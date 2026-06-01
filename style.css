@@ -1,0 +1,389 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background: #e8e4f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background: #faf5ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+  position: relative;
+  border-bottom: 1px solid #e0d6eb;
+}
+
+.logo {
+  position: absolute;
+  left: 24px;
+  height: 65px;
+  width: auto;
+}
+
+.header-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6b5a7e;
+}
+
+/* ОСНОВНОЕ МЕНЮ */
+.main-nav {
+  background: #faf5ff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #e0d6eb;
+}
+
+.menu-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.menu-btn {
+  background: #ede5f5;
+  color: #6b5a7e;
+  padding: 8px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.menu-btn:hover {
+  background: #dfd2ec;
+  transform: translateY(-1px);
+}
+
+.menu-btn.active {
+  background: #b8a9cf;
+  color: white;
+}
+
+/* ПОДМЕНЮ (СОРТИРОВКА) */
+.submenu {
+  background: #f0edf5;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #e0d6eb;
+}
+
+.submenu-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.submenu-btn {
+  background: transparent;
+  color: #8a7a9a;
+  padding: 5px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+}
+
+.submenu-btn:hover {
+  background: #e2d9ed;
+  color: #6b5a7e;
+}
+
+.submenu-btn.active {
+  background: #b8a9cf;
+  color: white;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 28px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ТАБЛИЦА */
+.table-container {
+  overflow-x: auto;
+  background: #ffffffdd;
+  border-radius: 20px;
+  border: 1px solid #e0d6eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.contacts-table th {
+  background: #f5effa;
+  padding: 12px 10px;
+  text-align: left;
+  font-weight: 600;
+  color: #6b5a7e;
+  border-bottom: 1px solid #e0d6eb;
+}
+
+.contacts-table td {
+  padding: 10px;
+  border-bottom: 1px solid #f0eaf5;
+  color: #5a4a6e;
+}
+
+.contacts-table tr:hover {
+  background: #fcf9ff;
+}
+
+/* ПАГИНАЦИЯ */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.pagination-btn {
+  background: #faf5ff;
+  border: 1px solid #e0d6eb;
+  color: #6b5a7e;
+  padding: 6px 14px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.pagination-btn:hover {
+  background: #ede5f5;
+  border-color: #b8a9cf;
+}
+
+.pagination-btn.active {
+  background: #b8a9cf;
+  border-color: #b8a9cf;
+  color: white;
+}
+
+/* ФОРМЫ */
+.form-container,
+.edit-container,
+.delete-container {
+  background: #ffffffdd;
+  border-radius: 24px;
+  padding: 28px;
+  max-width: 550px;
+  margin: 0 auto;
+  border: 1px solid #e0d6eb;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.form-container h2,
+.edit-container h2,
+.delete-container h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #6b5a7e;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #7a6a8a;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e0d6eb;
+  border-radius: 14px;
+  font-size: 0.85rem;
+  font-family: inherit;
+  background: #fefcff;
+  transition: all 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #b8a9cf;
+  background: white;
+  box-shadow: 0 0 0 3px #f0eaf5;
+}
+
+.submit-btn {
+  background: #b8a9cf;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s;
+}
+
+.submit-btn:hover {
+  background: #a595bd;
+  transform: translateY(-1px);
+}
+
+/* СООБЩЕНИЯ */
+.success-message {
+  background: #e2f0e6;
+  color: #4a7c5c;
+  padding: 10px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 0.8rem;
+  border: 1px solid #cde0d4;
+}
+
+.error-message {
+  background: #f5e6e6;
+  color: #b56a6a;
+  padding: 10px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 0.8rem;
+  border: 1px solid #e8d4d4;
+}
+
+/* СПИСКИ ДЛЯ РЕДАКТИРОВАНИЯ И УДАЛЕНИЯ */
+.contact-list {
+  margin-bottom: 24px;
+  padding: 18px;
+  background: #fefcff;
+  border-radius: 18px;
+  border: 1px solid #e0d6eb;
+}
+
+.contact-list h3 {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: #6b5a7e;
+}
+
+.contact-list ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.contact-list li {
+  display: inline;
+}
+
+.contact-link,
+.delete-link {
+  display: inline-block;
+  background: #faf5ff;
+  border: 1px solid #e0d6eb;
+  color: #6b5a7e;
+  padding: 5px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+}
+
+.contact-link:hover,
+.delete-link:hover {
+  background: #ede5f5;
+  transform: translateY(-1px);
+}
+
+.contact-link.current {
+  background: #b8a9cf;
+  border-color: #b8a9cf;
+  color: white;
+}
+
+.delete-link {
+  color: #b56a6a;
+}
+
+.delete-link:hover {
+  background: #f5e6e6;
+  border-color: #d4bfbf;
+  color: #b56a6a;
+}
+
+/* FOOTER */
+.footer {
+  background: #faf5ff;
+  text-align: center;
+  padding: 14px;
+  font-size: 0.7rem;
+  color: #9a8aaa;
+  border-top: 1px solid #e0d6eb;
+}
+
+/* АДАПТАЦИЯ */
+@media (max-width: 768px) {
+  .main {
+    padding: 16px;
+  }
+  .menu-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .menu-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .contacts-table {
+    font-size: 0.7rem;
+  }
+  .contacts-table th,
+  .contacts-table td {
+    padding: 6px 8px;
+  }
+  .form-container,
+  .edit-container,
+  .delete-container {
+    padding: 18px;
+  }
+  .logo {
+    height: 45px;
+  }
+  .header-title {
+    font-size: 0.75rem;
+  }
+}
