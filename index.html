@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Калькулятор | Лабораторная работа</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER на всю ширину -->
+    <header class="header">
+      <img class="logo" src="logo.png" alt="Московский Политех" />
+      <span class="header-title">Лабораторная работа - "Calculator"</span>
+    </header>
+
+    <!-- MAIN с калькулятором по центру -->
+    <main class="main">
+      <div class="calc-wrap">
+        <!-- Дисплей -->
+        <div class="display">
+          <div id="result-display"></div>
+          <div id="expr-display"></div>
+        </div>
+
+        <!-- Скрытая форма для отправки на сервер -->
+        <form id="calc-form" method="POST" action="calculate.php">
+          <input type="hidden" name="expression" id="form-expr" />
+        </form>
+
+        <div class="btn-grids">
+          <div class="btn-grid top-btn-grid">
+            <button class="btn-par" onclick="appendText('(')">(</button>
+            <button class="btn-par" onclick="appendText(')')">)</button>
+            <button class="btn-fn" onclick="appendText('fact(')">n!</button>
+            <button class="btn-fn" onclick="appendText('^')">xʸ</button>
+            <button class="btn-fn" onclick="appendText('ln(')">ln</button>
+            <button class="btn-fn" onclick="appendText('log(')">log</button>
+            <button class="btn-const" onclick="appendText('pi')">π</button>
+            <button class="btn-const" onclick="appendText('e')">e</button>
+          </div>
+
+          <div class="btn-grid bottom-btn-grid">
+            <button class="btn-del" onclick="deleteLast()">⌫</button>
+            <button class="btn-clr" onclick="clearAll()">AC</button>
+            <button class="btn-fn" onclick="appendText('sqrt(')">√</button>
+            <button class="btn-op" onclick="appendText('/')">÷</button>
+
+            <button onclick="appendText('7')">7</button>
+            <button onclick="appendText('8')">8</button>
+            <button onclick="appendText('9')">9</button>
+            <button class="btn-op" onclick="appendText('*')">×</button>
+
+            <button onclick="appendText('4')">4</button>
+            <button onclick="appendText('5')">5</button>
+            <button onclick="appendText('6')">6</button>
+            <button class="btn-op" onclick="appendText('-')">−</button>
+
+            <button onclick="appendText('1')">1</button>
+            <button onclick="appendText('2')">2</button>
+            <button onclick="appendText('3')">3</button>
+            <button class="btn-op" onclick="appendText('+')">+</button>
+
+            <button onclick="appendText('.')">.</button>
+            <button onclick="appendText('0')">0</button>
+            <button class="btn-eq" onclick="calculate()">=</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER на всю ширину -->
+    <footer class="footer">
+      задание для самостоятельной работы | Серверная веб-разработка
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
