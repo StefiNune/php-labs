@@ -1,0 +1,53 @@
+.layout {
+  width: 100%;
+  max-width: 1024px;
+  margin: auto;
+  background-color: white;
+  border-collapse: collapse;
+}
+
+.layout tr td {
+  padding: 20px;
+  vertical-align: top;
+  border: solid 1px gray;
+}
+
+.header {
+  font-size: 30px;
+}
+
+.footer {
+  text-align: center;
+}
+
+.sidebarHeader {
+  font-size: 20px;
+}
+
+.sidebar ul {
+  padding-left: 20px;
+}
+
+a,
+a:visited {
+  color: darkgreen;
+}
+
+a:hover {
+  color: #4a7c5c;
+}
+
+h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.5;
+}
+
+hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
