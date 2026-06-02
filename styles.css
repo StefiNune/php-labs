@@ -1,0 +1,377 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #e8e4f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background: #faf5ff;
+  color: #6b5a7e;
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid #e0d6eb;
+  width: 100%;
+}
+
+/* FOOTER */
+.footer {
+  background: #faf5ff;
+  color: #9a8aaa;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  border-top: 1px solid #e0d6eb;
+  width: 100%;
+}
+
+/* КОНТЕЙНЕР ДЛЯ КОНТЕНТА - ЦЕНТРИРОВАНИЕ */
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ОСНОВНАЯ ТАБЛИЦА (МАКЕТ) - ЦЕНТРИРОВАНА */
+.layout {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-collapse: collapse;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.layout tr td {
+  padding: 30px;
+  vertical-align: top;
+  border: none;
+}
+
+/* САЙДБАР - ФИКСИРОВАННАЯ ШИРИНА */
+.sidebar {
+  width: 280px;
+  background: #fefcff;
+}
+
+.sidebarHeader {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #6b5a7e;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0d6eb;
+}
+
+.sidebar ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.sidebar li a {
+  color: #7a6a8a;
+  text-decoration: none;
+  transition: all 0.2s;
+  display: block;
+  padding: 6px 0;
+}
+
+.sidebar li a:hover {
+  color: #b8a9cf;
+  padding-left: 8px;
+}
+
+.sidebarInfo {
+  margin-top: 20px;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #9a8aaa;
+  text-align: center;
+}
+
+/* ОБЩИЕ СТИЛИ ДЛЯ ССЫЛОК */
+a {
+  color: #b8a9cf;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #9a8aaa;
+  text-decoration: underline;
+}
+
+/* ЗАГОЛОВКИ */
+h2 {
+  color: #6b5a7e;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+h3 {
+  color: #7a6a8a;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* ПАРАГРАФЫ */
+p {
+  line-height: 1.6;
+  color: #5a4a6e;
+  margin-bottom: 12px;
+}
+
+hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #e0d6eb;
+}
+
+/*  СТИЛИ ДЛЯ СТАТЕЙ */
+.article-preview {
+  margin-bottom: 30px;
+}
+
+.article-preview h2 a {
+  color: #6b5a7e;
+}
+
+.article-preview h2 a:hover {
+  color: #b8a9cf;
+}
+
+.author {
+  color: #9a8aaa;
+  font-size: 13px;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.article-content {
+  line-height: 1.8;
+}
+
+.edit-link,
+.back-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #b8a9cf;
+}
+
+/* СТИЛИ ДЛЯ ФОРМ */
+.edit-form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #6b5a7e;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0d6eb;
+  border-radius: 12px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #b8a9cf;
+  box-shadow: 0 0 0 3px #f0eaf5;
+}
+
+.submit-btn {
+  background: #b8a9cf;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.submit-btn:hover {
+  background: #9a8aaa;
+  transform: translateY(-2px);
+}
+
+.cancel-link {
+  margin-left: 15px;
+  color: #b8a9cf;
+}
+
+/*СТИЛИ ДЛЯ КАЛЬКУЛЯТОРА */
+.calculator {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #2a2a3a;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.calc-display {
+  background: #0f0f1a;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.calc-display input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 24px;
+  text-align: right;
+  outline: none;
+}
+
+.calc-result {
+  text-align: right;
+  color: #4ade80;
+  margin-top: 8px;
+}
+
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calc-btn {
+  background: #3a3a4a;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.calc-btn:hover {
+  background: #4a4a5a;
+  transform: translateY(-2px);
+}
+
+.calc-btn.operator {
+  background: #f59e0b;
+}
+
+.calc-btn.equals {
+  background: #4ade80;
+  grid-column: span 2;
+}
+
+.calc-btn.clear {
+  background: #ef4444;
+}
+
+/*ДИНАМИЧЕСКИЕ СТРАНИЦЫ (HELLO/BYE) */
+.hello-message,
+.bye-message {
+  text-align: center;
+  padding: 40px;
+}
+
+.hello-message p,
+.bye-message p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #b8a9cf;
+  margin: 20px 0;
+}
+
+/* СТРАНИЦА "ОБО МНЕ" */
+.about-page {
+  text-align: center;
+  padding: 20px;
+}
+
+/* СТРАНИЦА 404  */
+.error-message {
+  text-align: center;
+  padding: 40px;
+}
+
+/* ООП СТРАНИЦЫ */
+.oop-demo {
+  padding: 20px;
+}
+
+.oop-demo pre {
+  background: #f0eaf5;
+  padding: 15px;
+  border-radius: 12px;
+  overflow-x: auto;
+  font-size: 13px;
+  font-family: "Courier New", monospace;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* ========== АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ УСТРОЙСТВ ========== */
+@media (max-width: 768px) {
+  .layout tr td {
+    padding: 20px;
+    display: block;
+    width: 100%;
+  }
+
+  .sidebar {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .header {
+    font-size: 22px;
+    padding: 15px;
+  }
+
+  .calculator {
+    max-width: 100%;
+  }
+
+  .hello-message p,
+  .bye-message p {
+    font-size: 24px;
+  }
+
+  .oop-demo pre {
+    font-size: 11px;
+  }
+
+  .content-wrapper {
+    padding: 20px;
+  }
+}
